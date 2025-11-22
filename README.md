@@ -1,0 +1,1 @@
+# Backend - GameTracker PRO\n\nInstrucciones: create a .env with MONGO_URI, run npm install then npm run seed then npm run dev
